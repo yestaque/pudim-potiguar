@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./styles.css";
+import logo from "./assets/pudim-potiguar.jpeg";
 
 const produtos = [
   { id: 1, nome: "Pudim 220ml", preco: 12 },
@@ -89,7 +90,14 @@ export default function App() {
 
   return (
     <div>
-      <div className="header">🍮 Pudim Potiguar</div>
+      <div className="header">
+  <img
+    src={logo}
+    alt="Pudim Potiguar"
+    className="banner"
+  />
+  <h1>🍮 Pudim Potiguar</h1>
+</div>
 
       <div className="container">
 
