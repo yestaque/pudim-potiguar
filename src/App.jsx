@@ -71,7 +71,7 @@ export default function App() {
 
   mensagem += `%0A💰 Total: R$ ${total()}`;
 
-  const numeroWhatsApp = "5584991666404"; // 🔴 TROQUE PELO SEU NÚMERO
+  const numeroWhatsApp = "5584996708089"; // 🔴 TROQUE PELO SEU NÚMERO
 
   const url = `https://wa.me/${numeroWhatsApp}?text=${mensagem}`;
 
